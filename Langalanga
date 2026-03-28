@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Langalanga Memes</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+header {
+  background: linear-gradient(45deg, orange, yellow);
+  padding: 20px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: #333;
+  padding: 10px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+}
+.container {
+  padding: 20px;
+}
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+button {
+  padding: 10px 15px;
+  border: none;
+  background: orange;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+}
+</style>
+</head>
+<body><header>😂 Langalanga Memes</header><nav>
+<a href="#">Home</a>
+<a href="#">Categories</a>
+<a href="#">Submit</a>
+<a href="#">About</a>
+</nav><div class="container">
+<h2>Laugh Till You Drop 😂</h2><button onclick="randomJoke()">Random Joke</button>
+
+<div id="jokes">
+<div class="card">Teacher: Why are you late? Student: Because of the sign. Teacher: What sign? Student: The one that says 'School Ahead, Go Slow!' 😂</div>
+<div class="card">I told my girlfriend she drew her eyebrows too high… She looked surprised 😂</div>
+</div>
+</div><footer>
+Langalanga Memes © 2026 | Follow us on TikTok & YouTube
+</footer><script>
+function randomJoke() {
+  const jokes = [
+    "Why don’t skeletons fight each other? They don’t have the guts 😂",
+    "I ate a clock yesterday, it was very time-consuming 😂",
+    "Why did the student eat his homework? Because the teacher said it was a piece of cake 😂"
+  ];
+  const random = jokes[Math.floor(Math.random() * jokes.length)];
+  const div = document.createElement('div');
+  div.className = 'card';
